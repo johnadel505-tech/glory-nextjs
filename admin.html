@@ -1,0 +1,38 @@
+<!-- ============================== -->
+<!-- admin.html (Admin Management) -->
+<!-- ============================== -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Glory - Admin</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+<header class="glass-header">
+  <h1>Glory Admin</h1>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="products.html">Products</a>
+    <a href="cart.html">Cart</a>
+    <a href="admin.html">Admin</a>
+  </nav>
+</header>
+
+<h2 class="page-title">Add New Product</h2>
+<form id="admin-form" class="glass admin-form">
+  <input type="text" id="pname" placeholder="Product Name" required />
+  <input type="number" id="pprice" placeholder="Price" required />
+  <input type="text" id="pimage" placeholder="Image URL" required />
+  <select id="pcategory">
+    <option value="men">Men</option>
+    <option value="women">Women</option>
+    <option value="kids">Kids</option>
+  </select>
+  <button class="btn" type="submit">Add Product</button>
+</form>
+
+<script src="script.js"></script>
+</body>
+</html>

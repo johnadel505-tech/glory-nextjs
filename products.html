@@ -1,0 +1,45 @@
+<!-- =============================== -->
+<!-- products.html (Products Page) -->
+<!-- =============================== -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Glory - Products</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="glass-header">
+    <h1>Glory</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="products.html">Products</a>
+      <a href="cart.html">Cart</a>
+      <a href="admin.html">Admin</a>
+    </nav>
+  </header>
+
+  <h2 class="page-title">Our Collection</h2>
+
+  <div class="filter-bar glass">
+    <input type="text" id="search" placeholder="Search..." />
+    <select id="categoryFilter">
+      <option value="all">All Categories</option>
+      <option value="men">Men</option>
+      <option value="women">Women</option>
+      <option value="kids">Kids</option>
+    </select>
+    <select id="priceFilter">
+      <option value="all">All Prices</option>
+      <option value="low">Below $50</option>
+      <option value="mid">$50 - $80</option>
+      <option value="high">Above $80</option>
+    </select>
+  </div>
+
+  <div id="product-list" class="grid"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,56 @@
+
+body {
+  margin: 0;
+  font-family: Poppins, sans-serif;
+  background: #e6e9ef;
+}
+.glass-header {
+  backdrop-filter: blur(10px);
+  background: rgba(255,255,255,0.3);
+  padding: 20px;
+  display: flex;
+  justify-content: space-between;
+}
+.hero {
+  padding: 100px;
+  text-align: center;
+  background: url('https://images.unsplash.com/photo-1524250502761-1ac6f2e30d43') center/cover;
+}
+.btn {
+  padding: 10px 20px;
+  background: black;
+  color: white;
+  border-radius: 8px;
+  cursor: pointer;
+}
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 20px;
+  padding: 20px;
+}
+.card {
+  background: white;
+  border-radius: 12px;
+  padding: 15px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+  transition: 0.3s;
+}
+.card:hover {
+  transform: translateY(-5px);
+}
+.card img {
+  width: 100%;
+  border-radius: 12px;
+}
+.glass {
+  backdrop-filter: blur(12px);
+  background: rgba(255,255,255,0.4);
+  padding: 20px;
+  border-radius: 12px;
+}
+.filter-bar {
+  display: flex;
+  gap: 10px;
+  margin: 20px;
+}
